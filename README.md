@@ -1,4 +1,4 @@
-# Highliner plugin for BINO
+# Highliner
 
 ## Installation:
 To install required libraries:
